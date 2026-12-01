@@ -1,0 +1,11 @@
+name: ctds
+channels:
+  - defaults
+dependencies:
+  - ipykernel
+  - jupyterlab
+  - python=3.12
+  - pandas
+  - matplotlib
+  - numpy
+prefix: /opt/anaconda3/envs/ctds

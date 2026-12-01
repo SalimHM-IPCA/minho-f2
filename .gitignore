@@ -1,0 +1,7 @@
+outputs/
+.ipynb_checkpoints/
+*_run.ipynb
+.env
+__pycache__/
+
+.DS_Store
